@@ -1,2 +1,0 @@
-# TravelVerse
-AI Travel Companion
